@@ -1,0 +1,33 @@
+{
+  "name": "cycux",
+  "version": "1.0.0",
+  "private": true,
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node ./test/run_tests.js",
+    "start-agent": "node ./cycux/agent/index.js",
+    "start": "node index.js",
+    "verify-telegram": "node ./scripts/verify_telegram.js",
+    "verify-env": "node ./scripts/verify_env.js",
+    "verify-connectors": "node ./scripts/verify_connectors.js",
+    "verify-wallet": "node ./scripts/verify_wallet.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@langchain/openai": "^1.4.7",
+    "axios": "^1.16.1",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "ethers": "^6.16.0",
+    "express": "^5.2.1",
+    "langchain": "^1.4.2",
+    "node-telegram-bot-api": "^0.67.0",
+    "openai": "^6.39.0",
+    "sqlite3": "^6.0.1",
+    "viem": "^2.50.4"
+  }
+}

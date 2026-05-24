@@ -1,0 +1,669 @@
+
+Step-by-Step Guide to Build Your CYCUX Forensic AI Agent
+
+This guide will help you build CYCUX — an AI-powered crypto forensic investigation platform using:
+
+[Circle Agent Stack](https://agents.circle.com?utm_source=chatgpt.com)
+
+AI agents
+
+blockchain intelligence
+
+OSINT tooling
+
+cross-chain tracing
+
+real-time alerts
+
+
+---
+
+PHASE 1 — SET UP YOUR MACHINE
+
+Step 1 — Install Core Software
+
+Install these first:
+
+1. Node.js
+
+[Node.js](https://nodejs.org?utm_source=chatgpt.com)
+
+Install version 20+.
+
+
+---
+
+2. Git
+
+[Git SCM](https://git-scm.com?utm_source=chatgpt.com)
+
+
+---
+
+3. Cursor AI
+
+[Cursor AI](https://www.cursor.com?utm_source=chatgpt.com)
+
+This becomes your AI coding assistant.
+
+
+---
+
+PHASE 2 — CREATE YOUR PROJECT
+
+Step 2 — Create Project Folder
+
+Open PowerShell:
+
+mkdir cycux
+cd cycux
+
+
+---
+
+Step 3 — Initialize Node Project
+
+npm init -y
+
+
+---
+
+PHASE 3 — INSTALL CIRCLE AGENT STACK
+
+Step 4 — Install Circle CLI
+
+npm install -g @circle-fin/cli
+
+Verify:
+
+circle --help
+
+
+---
+
+Step 5 — Login to Circle
+
+circle wallet login
+
+Accept terms:
+
+press Enter
+
+
+Then:
+
+enter email
+
+enter OTP
+
+
+Verify:
+
+circle wallet status
+
+
+---
+
+Step 6 — Create Your Agent Wallet
+
+Recommended chain:
+
+Base
+
+
+Run:
+
+circle wallet create base
+
+Then:
+
+circle wallet list
+
+Copy:
+
+wallet address
+
+wallet ID
+
+
+
+---
+
+PHASE 4 — INSTALL YOUR FORENSIC STACK
+
+Step 7 — Install Backend Dependencies
+
+npm install express dotenv axios cors
+
+
+---
+
+Step 8 — Install Blockchain Libraries
+
+Start with ethers:
+
+npm install ethers
+
+Later you can add viem:
+
+npm install viem
+
+
+---
+
+Step 9 — Install AI STACK
+
+npm install openai langchain @langchain/openai
+
+
+---
+
+Step 10 — Install Database STACK
+
+npm install prisma pg redis neo4j-driver
+
+Initialize Prisma:
+
+npx prisma init
+
+
+---
+
+PHASE 5 — OPEN PROJECT IN CURSOR
+
+Step 11 — Launch Cursor
+
+cursor .
+
+
+---
+
+PHASE 6 — CREATE PROJECT STRUCTURE
+
+Step 12 — Create Folders
+
+Inside Cursor create:
+
+cycux/
+├── agents/
+├── api/
+├── blockchain/
+├── osint/
+├── graphs/
+├── reports/
+├── alerts/
+├── investigations/
+├── dashboard/
+├── prisma/
+├── src/
+├── .env
+├── index.ts
+└── package.json
+
+
+---
+
+PHASE 7 — CONFIGURE ENVIRONMENT VARIABLES
+
+Step 13 — Create .env
+
+Example:
+
+OPENAI_API_KEY=
+CIRCLE_API_KEY=
+ALCHEMY_API_KEY=
+HELIUS_API_KEY=
+ETHERSCAN_API_KEY=
+TELEGRAM_BOT_TOKEN=
+DISCORD_WEBHOOK=
+
+Never expose these publicly.
+
+
+---
+
+PHASE 8 — BUILD THE CORE AGENT
+
+Step 14 — Create Main Agent
+
+Create:
+
+src/index.ts
+
+Starter example:
+
+import dotenv from "dotenv";
+dotenv.config();
+
+console.log("CYCUX online...");
+
+Run:
+
+npx tsx src/index.ts
+
+
+---
+
+PHASE 9 — CONNECT BLOCKCHAIN DATA
+
+Step 15 — Add Blockchain Providers
+
+Register:
+
+[Alchemy](https://www.alchemy.com?utm_source=chatgpt.com)
+
+[Helius](https://www.helius.dev?utm_source=chatgpt.com)
+
+[QuickNode](https://www.quicknode.com?utm_source=chatgpt.com)
+
+
+These give:
+
+RPC access
+
+transaction data
+
+wallet monitoring
+
+
+
+---
+
+PHASE 10 — BUILD WALLET TRACKER
+
+Step 16 — Create Wallet Monitor
+
+Create:
+
+blockchain/walletTracker.ts
+
+Functions:
+
+monitor wallets
+
+detect transfers
+
+detect bridge usage
+
+detect deployers
+
+monitor stablecoin movement
+
+
+Use:
+
+ethers
+
+Alchemy websockets
+
+
+
+---
+
+PHASE 11 — BUILD FORENSIC MODULES
+
+Step 17 — Add Explorer Integrations
+
+Integrate:
+
+[Etherscan](https://etherscan.io?utm_source=chatgpt.com)
+
+[Solscan](https://solscan.io?utm_source=chatgpt.com)
+
+[Blockchair](https://blockchair.com?utm_source=chatgpt.com)
+
+[Arkham](https://arkhamintelligence.com?utm_source=chatgpt.com)
+
+
+Capabilities:
+
+address analysis
+
+token tracking
+
+entity labels
+
+transaction history
+
+
+
+---
+
+PHASE 12 — BUILD BRIDGE ANALYSIS
+
+Step 18 — Add Bridge Intelligence
+
+Integrate:
+
+[Range](https://www.range.org?utm_source=chatgpt.com)
+
+[Socketscan](https://socketscan.io?utm_source=chatgpt.com)
+
+[Pulsy](https://pulsy.io?utm_source=chatgpt.com)
+
+
+Track:
+
+CCTP transfers
+
+bridge laundering
+
+cross-chain movement
+
+
+
+---
+
+PHASE 13 — BUILD OSINT ENGINE
+
+Step 19 — Add OSINT Modules
+
+Create:
+
+osint/
+
+Integrate:
+
+[IntelX](https://intelx.io?utm_source=chatgpt.com)
+
+[Snusbase](https://snusbase.com?utm_source=chatgpt.com)
+
+[LeakPeek](https://leakpeek.com?utm_source=chatgpt.com)
+
+[Hudson Rock](https://www.hudsonrock.com?utm_source=chatgpt.com)
+
+
+Capabilities:
+
+email lookup
+
+username correlation
+
+IP intelligence
+
+infostealer analysis
+
+
+
+---
+
+PHASE 14 — BUILD SOCIAL INTELLIGENCE
+
+Step 20 — Create Social Monitoring Agent
+
+Monitor:
+
+X/Twitter
+
+Telegram
+
+Discord
+
+GitHub
+
+
+Track:
+
+meme coin launches
+
+scam coordination
+
+phishing campaigns
+
+influencer wallets
+
+
+
+---
+
+PHASE 15 — BUILD GRAPH ANALYSIS
+
+Step 21 — Install Visualization Tools
+
+Install:
+
+npm install cytoscape d3
+
+Use:
+
+Neo4j
+
+Cytoscape.js
+
+
+Visualize:
+
+wallet clusters
+
+laundering routes
+
+exploit flows
+
+
+
+---
+
+PHASE 16 — BUILD AI REPORT GENERATION
+
+Step 22 — Create Report Agent
+
+Create:
+
+agents/reportAgent.ts
+
+Generate:
+
+exploit summaries
+
+attack timelines
+
+laundering analysis
+
+wallet attribution
+
+
+Use OpenAI for:
+
+reasoning
+
+summarization
+
+correlation
+
+
+
+---
+
+PHASE 17 — BUILD ALERT SYSTEM
+
+Step 23 — Add Real-Time Alerts
+
+Create:
+
+alerts/
+
+Send alerts via:
+
+Telegram
+
+Discord
+
+email
+
+webhooks
+
+
+Alert examples:
+
+suspicious transfer
+
+exploit detected
+
+rug pull warning
+
+
+
+---
+
+PHASE 18 — BUILD MULTI-AGENT SYSTEM
+
+Step 24 — Create Specialized Agents
+
+Inside:
+
+agents/
+
+Create:
+
+walletAgent.ts
+
+bridgeAgent.ts
+
+osintAgent.ts
+
+socialAgent.ts
+
+reportAgent.ts
+
+riskAgent.ts
+
+
+Each handles a separate workflow.
+
+
+
+---
+
+PHASE 19 — BUILD FRONTEND DASHBOARD
+
+Step 25 — Create Next.js Dashboard
+
+Run:
+
+npx create-next-app@latest
+
+Choose:
+
+TypeScript
+
+Tailwind
+
+App Router
+
+
+
+---
+
+Step 26 — Create Dashboard Pages
+
+Pages:
+
+Wallet Monitoring
+
+Graph View
+
+Exploit Reports
+
+Bridge Tracking
+
+OSINT
+
+Alerts
+
+
+
+---
+
+PHASE 20 — DEPLOY
+
+Step 27 — Deploy Backend
+
+Use:
+
+[Railway](https://railway.app?utm_source=chatgpt.com)
+
+[Render](https://render.com?utm_source=chatgpt.com)
+
+
+
+---
+
+Step 28 — Deploy Frontend
+
+Use:
+
+[Vercel](https://vercel.com?utm_source=chatgpt.com)
+
+
+
+---
+
+PHASE 21 — SCALE INTO A REAL INTELLIGENCE PLATFORM
+
+Step 29 — Add Advanced AI
+
+Later add:
+
+anomaly detection
+
+wallet fingerprinting
+
+behavioral clustering
+
+exploit prediction
+
+autonomous investigations
+
+
+
+---
+
+BEST BUILD ORDER
+
+Do NOT build everything immediately.
+
+Start with:
+
+MVP
+
+1. wallet tracker
+
+
+2. AI summaries
+
+
+3. Telegram alerts
+
+
+4. bridge monitoring
+
+
+5. USDC tracking
+
+
+
+Then scale gradually.
+
+
+
+---
+
+YOUR LONG-TERM VISION
+
+CYCUX can evolve into:
+
+crypto intelligence platform
+
+forensic SaaS
+
+stablecoin compliance system
+
+AI investigator network
+
+exploit detection infrastructure
+
+autonomous security agent ecosystem
+
+
+That’s where the real moat is.
+
