@@ -1,0 +1,22 @@
+{
+  "name": "@cycux/sdk",
+  "version": "0.1.0",
+  "description": "Cycux client SDK — transparent x402 stream payment for HTTP resources",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  },
+  "peerDependencies": {
+    "@cycux/types": "*"
+  }
+}

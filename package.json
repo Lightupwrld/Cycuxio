@@ -1,33 +1,38 @@
 {
   "name": "cycux",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "private": true,
-  "description": "",
-  "main": "index.js",
+  "description": "Agent-to-agent x402 streaming payment infrastructure on Arc L1 (Chain ID 5042002)",
+  "workspaces": [
+    "backend",
+    "sdk/cycux-sdk",
+    "packages/types",
+    "apps/dashboard"
+  ],
   "scripts": {
-    "test": "node ./test/run_tests.js",
-    "start-agent": "node ./cycux/agent/index.js",
+    "compile": "npx hardhat compile",
+    "deploy:testnet": "npx hardhat run scripts/deploy.ts --network arcTestnet",
+    "backend:dev": "npm --workspace @cycux/backend run dev",
+    "dashboard:dev": "npm --workspace @cycux/dashboard run dev",
+    "sdk:build": "npm --workspace @cycux/sdk run build",
+    "test": "npx hardhat test",
+    "test:watch": "npx hardhat test --watch",
     "start": "node index.js",
-    "verify-telegram": "node ./scripts/verify_telegram.js",
+    "start-agent": "node ./cycux/agent/index.js",
     "verify-env": "node ./scripts/verify_env.js",
     "verify-connectors": "node ./scripts/verify_connectors.js",
     "verify-wallet": "node ./scripts/verify_wallet.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.0"
+  },
   "dependencies": {
-    "@langchain/openai": "^1.4.7",
-    "axios": "^1.16.1",
-    "cors": "^2.8.6",
-    "dotenv": "^17.4.2",
-    "ethers": "^6.16.0",
-    "express": "^5.2.1",
-    "langchain": "^1.4.2",
-    "node-telegram-bot-api": "^0.67.0",
-    "openai": "^6.39.0",
-    "sqlite3": "^6.0.1",
-    "viem": "^2.50.4"
+    "sqlite3": "^5.1.7",
+    "node-telegram-bot-api": "^0.66.0"
   }
 }

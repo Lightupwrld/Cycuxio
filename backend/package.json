@@ -1,0 +1,22 @@
+{
+  "name": "@cycux/backend",
+  "version": "0.1.0",
+  "description": "Cycux backend — Express server with x402 middleware",
+  "private": true,
+  "scripts": {
+    "dev": "ts-node --esm src/server.ts",
+    "build": "tsc",
+    "start": "node dist/src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "ethers": "^6.13.0",
+    "dotenv": "^16.4.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0",
+    "@types/express": "^4.17.21",
+    "ts-node": "^10.9.0"
+  }
+}

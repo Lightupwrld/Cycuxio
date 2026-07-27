@@ -1,0 +1,14 @@
+{
+  "name": "@cycux/types",
+  "version": "0.1.0",
+  "description": "Shared TypeScript types for the Cycux monorepo",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  }
+}

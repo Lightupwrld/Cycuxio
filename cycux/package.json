@@ -1,0 +1,28 @@
+{
+  "name": "cycux",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-to-agent x402 streaming payment infrastructure on ARC L1",
+  "workspaces": [
+    "backend",
+    "sdk/cycux-sdk",
+    "packages/types",
+    "apps/dashboard"
+  ],
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:testnet": "hardhat run scripts/deploy.ts --network arcTestnet",
+    "backend:dev": "npm --workspace backend run dev",
+    "dashboard:dev": "npm --workspace apps/dashboard run dev",
+    "sdk:build": "npm --workspace sdk/cycux-sdk run build",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "typescript": "^5.5.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.14.0",
+    "dotenv": "^16.4.0"
+  }
+}
